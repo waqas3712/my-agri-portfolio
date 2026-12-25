@@ -14,7 +14,7 @@ The website introduces my academic background, research interests, selected proj
 
 | Project | Type / status | Scope |
 |---|---|---|
-| PCSK9–Fexofenadine | Computational project | In-silico protein–ligand docking study using PCSK9 structure PDB 6U2P |
+| [PCSK9–Fexofenadine](https://github.com/waqas3712/pcsk9-fexofenadine-docking) | Summer-school computational project | Reported docking and 2 ns MD study; original GROMACS exports, reproducible analysis and a hardware-aware workflow; missing raw run inputs are documented |
 | Combined rice ideotype for Punjab | Academic design project | Literature-informed ideotype design for Punjab rice-growing environments |
 | CRISPR/Cas9 and FAD2 in canola | Literature / research concept | Review-oriented strategy to investigate oleic-acid improvement in *Brassica napus* |
 | Bioinformatics and computational biology | Developing skills | Building reproducible computational workflows and documenting learning |
@@ -23,7 +23,7 @@ Project descriptions distinguish computational predictions, academic design work
 
 ## Methods and learning areas
 
-- **Computational tools used in project work:** AutoDock Vina, PyMOL and GROMACS-related molecular-system file preparation.
+- **Computational tools used in project work:** AutoDock Vina, PyMOL and GROMACS (including available analysis exports).
 - **Academic subject exposure:** plant breeding, mutation breeding, TILLING/EcoTILLING concepts, germplasm evaluation, molecular genetics, micropropagation concepts and statistical analysis.
 - **Developing skills:** Python, Linux-based research workflows, bioinformatics and scientific documentation.
 
@@ -51,4 +51,4 @@ These labels indicate project use, academic exposure or active learning; they sh
 
 ---
 
-*This portfolio is maintained as an evolving academic record. Project reports, source files, datasets, figures and primary references will be linked when each item is ready for public review.*
+*This portfolio is maintained as an evolving academic record. The PCSK9 repository is linked above; other project materials will be linked when ready for public review.*
